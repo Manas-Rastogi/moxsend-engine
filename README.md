@@ -24,6 +24,7 @@ How it works
 ---------------------------------------------------
 Tech Stack
 ---------------------------------------------------
+---------------------------------------------------
 - Language: Java 17
 - Framework: Spring Boot
 - Database: MongoDB Atlas (for job tracking and results)
