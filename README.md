@@ -19,6 +19,7 @@ How it works
 ---------------------------------------------------
 ---------------------------------------------------
 3. AI Processing: In the background, the engine uses Llama 3.1 to create a custom opening line and two catchy subject lines for every lead.
+--------------------------------------------------
 ---------------------------------------------------
 4. Fetch: Use your jobId to download the completed results once the status hits COMPLETED.
 ---------------------------------------------------
